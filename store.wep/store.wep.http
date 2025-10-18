@@ -1,0 +1,6 @@
+@store.wep_HostAddress = http://localhost:5065
+
+GET {{store.wep_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
